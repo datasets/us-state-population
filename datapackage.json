@@ -146,14 +146,15 @@
         },
         "y": {
           "grid": true,
-          "label": "Net international migration (people)"
+          "label": "Net international migration (people)",
+          "tickFormat": "~s"
         },
         "marks": [
           {
             "type": "barY",
             "x": "year",
             "y": "international_migration",
-            "fill": "#4f46e5",
+            "fill": "#111827",
             "filter": [
               {
                 "field": "area",
