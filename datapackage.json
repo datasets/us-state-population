@@ -141,6 +141,7 @@
         "marginLeft": 60,
         "x": {
           "type": "band",
+          "tickFormat": "d",
           "label": "Year to 1 July"
         },
         "y": {

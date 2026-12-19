@@ -48,7 +48,7 @@ pkg = {
         "specType": "plot",
         "spec": {
             "height": 300, "marginLeft": 60,
-            "x": {"type": "band", "label": "Year to 1 July"},
+            "x": {"type": "band", "tickFormat": "d", "label": "Year to 1 July"},
             "y": {"grid": True, "label": "Net international migration (people)"},
             "marks": [
                 {"type": "barY", "x": "year", "y": "international_migration", "fill": "#4f46e5",
