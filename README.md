@@ -5,7 +5,7 @@ Net international migration to the United States turned negative in the year to 
 - **17 states and DC shrank.** Among them California, New York, Illinois, Pennsylvania and New Jersey; in 2024 every state but Hawaii, Vermont and West Virginia grew.
 - **Texas still adds the most.** It gained about 190,000 people, then North Carolina (95,000) and Florida (79,000). Idaho grew fastest, by 1.4%.
 - **Americans keep moving south.** North Carolina, Texas and Florida each gained about 64,000 to 79,000 people from other states; California lost about 180,000 and New York 110,000.
-- **14 states had more deaths than births,** Florida among them.
+- **13 states had more deaths than births,** Florida and Pennsylvania among them.
 
 ## Data
 
