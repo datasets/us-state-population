@@ -1,7 +1,7 @@
 {
   "name": "us-state-population",
   "title": "US State Population and Components of Change since 2020",
-  "description": "Net international migration to the United States turned negative in the year to July 2026, at about minus 28,000 after 2.7 million two years earlier, so the population grew by only about 510,000, the least since 2021. Texas added the most people; 17 states and the District of Columbia shrank. Population on 1 July each year since 2020 and its components (births, deaths, international and domestic migration) for the US, its regions and divisions, every state and Puerto Rico, from the Census Bureau's Vintage 2026 estimates.",
+  "description": "Net international migration to the United States turned negative in the year to July 2026, at about minus 28,000 after 2.7 million two years earlier, so the population grew by only about 510,000, the least in any year since the 2020 Census. Texas added the most people; 17 states and the District of Columbia shrank. Population on 1 July each year since 2020 and its components (births, deaths, international and domestic migration) for the US, its regions and divisions, every state, DC and Puerto Rico, from the Census Bureau's Vintage 2026 estimates.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [
@@ -133,7 +133,7 @@
     {
       "name": "international-migration",
       "title": "Net international migration to the US turned negative in the year to July 2026, after 2.7 million two years earlier",
-      "description": "Net international migration to the United States in each year to 1 July, 2021 to 2026, Census Bureau Vintage 2026 estimates.",
+      "description": "Net international migration to the United States in each year to 1 July, 2021 to 2026, Census Bureau Vintage 2026 estimates. 2026: about -28,000, too small to see at this scale.",
       "resourceName": "population",
       "specType": "plot",
       "spec": {

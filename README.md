@@ -1,10 +1,10 @@
-Net international migration to the United States turned negative in the year to July 2026: about 28,000 more people left than arrived, after a net 2.7 million arrivals in the year to July 2024. With births still outnumbering deaths by about 540,000, the population grew by only about 510,000 to 342.3 million, the smallest rise since 2021. This dataset has the population on 1 July each year since 2020 and its components of change for the US, its regions and divisions, every state, DC and Puerto Rico, from the Census Bureau's Vintage 2026 estimates, released on 17 December 2026.
+Net international migration to the United States turned negative in the year to July 2026: about 28,000 more people left than arrived, after a net 2.7 million arrivals in the year to July 2024. With births still outnumbering deaths by about 540,000, the population grew by only about 510,000 to 342.3 million, the smallest rise in any year since the 2020 Census. This dataset has the population on 1 July each year since 2020 and its components of change for the US, its regions and divisions, every state, DC and Puerto Rico, from the Census Bureau's Vintage 2026 estimates, released on 17 December 2026.
 
 ## What stands out
 
 - **17 states and DC shrank.** Among them California, New York, Illinois, Pennsylvania and New Jersey; in 2024 every state but Hawaii, Vermont and West Virginia grew.
 - **Texas still adds the most.** It gained about 190,000 people, then North Carolina (95,000) and Florida (79,000). Idaho grew fastest, by 1.4%.
-- **Americans keep moving south.** North Carolina, Texas and Florida each gained about 64,000 to 79,000 people from other states; California lost about 180,000 and New York 110,000.
+- **Americans keep moving south.** North Carolina gained about 79,000 people from other states, and Texas, Florida and South Carolina about 64,000 each; California lost about 180,000 and New York 110,000.
 - **13 states had more deaths than births,** Florida and Pennsylvania among them.
 
 ## Data
