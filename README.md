@@ -7,6 +7,10 @@ Net international migration to the United States turned negative in the year to 
 - **Americans keep moving south.** North Carolina gained about 79,000 people from other states, and Texas, Florida and South Carolina about 64,000 each; California lost about 180,000 and New York 110,000.
 - **13 states had more deaths than births,** Florida and Pennsylvania among them.
 
+## Stories from this data
+
+- [Why does California have so many homeless people?](https://datahub.io/blog/homelessness-lost-ground): Drugs, say some.
+
 ## Data
 
 - `data/us-state-population.csv`: one row per area and year, 2020-2026 (462 rows): population on 1 July, change over the year, births, deaths, natural change, international migration, domestic migration, net migration and the unassigned residual.
